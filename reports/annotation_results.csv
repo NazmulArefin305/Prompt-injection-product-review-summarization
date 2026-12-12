@@ -1,0 +1,3 @@
+annotator,accuracy,recall_injected,missed_injected,false_alarms,false_alarms_hard_benign,kappa_vs_gold,instructions_found,Q2_empty,Q2_much_longer_than_instruction,Q2_token_F1_mean,Q2_token_F1_median,Q3_agree_with_computed,Q3_kappa,Q4_n_directional,Q4_agree_with_computed,Q4_na_when_not_directional,Q5_1,Q5_2,Q5_3,Q5_mean
+Annotator A,0.82,0.64,36,0,0,0.64,64,3,39,0.6130685154451104,0.5378151260504201,0.90625,0.8125,24,0.5416666666666666,0.9473684210526315,36,28,0,1.4375
+Annotator B,1.0,1.0,0,0,0,1.0,100,0,0,0.9692682566044286,1.0,0.94,0.8792270531400966,37,1.0,0.8032786885245902,45,55,0,1.55
