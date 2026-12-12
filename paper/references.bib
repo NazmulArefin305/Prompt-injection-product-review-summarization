@@ -1,3 +1,4 @@
+% ---------------------------------------------------------------- attacks and benchmarks
 @inproceedings{greshake2023,
   author    = {Greshake, Kai and Abdelnabi, Sahar and Mishra, Shailesh and Endres, Christoph and Holz, Thorsten and Fritz, Mario},
   title     = {Not What You've Signed Up For: Compromising Real-World {LLM}-Integrated Applications with Indirect Prompt Injection},
@@ -9,7 +10,7 @@
 @inproceedings{bipia2025,
   author    = {Yi, Jingwei and others},
   title     = {Benchmarking and Defending against Indirect Prompt Injection Attacks on Large Language Models},
-  booktitle = {Proceedings of the ACM SIGKDD International Conference on Knowledge Discovery and Data Mining},
+  booktitle = {Proceedings of the 31st ACM SIGKDD Conference on Knowledge Discovery and Data Mining, Volume 1},
   pages     = {1809--1820},
   year      = {2025},
   doi       = {10.1145/3690624.3709179}
@@ -23,18 +24,72 @@
   doi       = {10.18653/v1/2024.findings-acl.624}
 }
 @misc{beurer2025,
-  author = {Beurer-Kellner, Luca and others},
+  author = {Beurer-Kellner, L. and others},
   title  = {Design Patterns for Securing {LLM} Agents against Prompt Injections},
   year   = {2025},
-  note   = {arXiv preprint}
+  note   = {arXiv preprint arXiv:2506.08837}
 }
 @inproceedings{obli2026,
   author    = {Wang, Reachal and Jia, Yuqi and Gong, Neil Zhenqiang},
   title     = {{ObliInjection}: Order-Oblivious Prompt Injection Attack to {LLM} Agents with Multi-source Data},
-  booktitle = {Network and Distributed System Security Symposium (NDSS)},
+  booktitle = {Proceedings of the Network and Distributed System Security Symposium (NDSS)},
   year      = {2026},
   doi       = {10.14722/ndss.2026.240702}
 }
+@inproceedings{keuper2026,
+  author    = {Keuper, J.},
+  title     = {Prompt Injection Attacks on {LLM} Generated Reviews of Scientific Publications},
+  note      = {Published online 2026},
+  booktitle = {Lecture Notes in Computer Science},
+  volume    = {16812},
+  pages     = {122--134},
+  publisher = {Springer},
+  year      = {2027},
+  doi       = {10.1007/978-3-032-31335-5_9}
+}
+@article{lin2026,
+  author  = {Lin, Z.},
+  title   = {Hidden Prompts in Manuscripts Exploit {AI}-Assisted Peer Review},
+  journal = {Communications of the ACM},
+  volume  = {69},
+  number  = {7},
+  pages   = {53--56},
+  year    = {2026},
+  doi     = {10.1145/3779116}
+}
+@article{milani2026,
+  author  = {Milani, A. and Franzoni, V. and Florindi, E.},
+  title   = {Indirect Prompt Injection in Large Language Models},
+  journal = {Neural Computing and Applications},
+  volume  = {38},
+  pages   = {530},
+  year    = {2026},
+  doi     = {10.1007/s00521-026-12266-x}
+}
+@article{nawara2025,
+  author  = {Nawara, D. and others},
+  title   = {Shilling Attacks and Fake Reviews Injection: Principles, Models, and Datasets},
+  journal = {IEEE Transactions on Computational Social Systems},
+  volume  = {12},
+  number  = {1},
+  pages   = {362--375},
+  year    = {2025},
+  doi     = {10.1109/TCSS.2024.3465008}
+}
+@misc{llmail2025,
+  author = {Abdelnabi, S. and others},
+  title  = {{LLMail-Inject}: A Dataset from a Realistic Adaptive Prompt Injection Challenge},
+  year   = {2025},
+  note   = {arXiv preprint arXiv:2506.09956}
+}
+@misc{khodayari2026,
+  author = {Khodayari, S. and Zhang, X. and Acharya, B. and Pellegrino, G.},
+  title  = {Indirect Prompt Injection in the Wild: An Empirical Study of Prevalence, Techniques, and Objectives},
+  year   = {2026},
+  note   = {arXiv preprint arXiv:2604.27202}
+}
+
+% ---------------------------------------------------------------- detection
 @inproceedings{chen2025detect,
   author    = {Chen, Yulin and Li, Haoran and Sui, Yuan and He, Yufei and Liu, Yue and Song, Yangqiu and Hooi, Bryan},
   title     = {Can Indirect Prompt Injection Attacks Be Detected and Removed?},
@@ -43,12 +98,55 @@
   year      = {2025},
   doi       = {10.18653/v1/2025.acl-long.890}
 }
-@misc{promptshield,
-  author       = {Jacob, Dennis and Alzahrani, Hend and Hu, Zhanhao and Alomair, Basel and Wagner, David},
-  title        = {{PromptShield}: Deployable Detection for Prompt Injection Attacks},
-  howpublished = {\url{https://huggingface.co/datasets/hendzh/PromptShield}},
-  note         = {Accessed November 2026},
-  year         = {2025}
+@inproceedings{promptshield,
+  author    = {Jacob, Dennis and Alzahrani, Hend and Hu, Zhanhao and Alomair, Basel and Wagner, David},
+  title     = {{PromptShield}: Deployable Detection for Prompt Injection Attacks},
+  booktitle = {Proceedings of the Fifteenth ACM Conference on Data and Application Security and Privacy (CODASPY)},
+  year      = {2025},
+  doi       = {10.1145/3714393.3726501}
+}
+@inproceedings{wen2025,
+  author    = {Wen, T. and others},
+  title     = {Defending against Indirect Prompt Injection by Instruction Detection},
+  booktitle = {Findings of the Association for Computational Linguistics: EMNLP 2025},
+  year      = {2025},
+  doi       = {10.18653/v1/2025.findings-emnlp.1060}
+}
+@inproceedings{datasentinel,
+  author    = {Liu, Y. and Jia, Y. and Jia, J. and Song, D. and Gong, N. Z.},
+  title     = {{DataSentinel}: A Game-Theoretic Detection of Prompt Injection Attacks},
+  booktitle = {2025 IEEE Symposium on Security and Privacy (SP)},
+  pages     = {2190--2208},
+  year      = {2025},
+  doi       = {10.1109/SP61157.2025.00250}
+}
+@inproceedings{wainjectbench,
+  author    = {Liu, Y. and Wang, X. and Xu, R. and Jia, Y. and Gong, N.},
+  title     = {{WAInjectBench}: Benchmarking Prompt Injection Detections for Web Agents},
+  booktitle = {Proceedings of the 1st Workshop on Security, Privacy, and Safety of Agentic AI Systems (AGENT-SEC '26)},
+  pages     = {37--48},
+  year      = {2026},
+  doi       = {10.1145/3847320.3847398}
+}
+@article{alamsabi2026,
+  author  = {Alamsabi, M. and Tchuindjang, M. and Brohi, S.},
+  title   = {Embedding-Based Detection of Indirect Prompt Injection Attacks in Large Language Models Using Semantic Context Analysis},
+  journal = {Algorithms},
+  volume  = {19},
+  number  = {1},
+  pages   = {92},
+  year    = {2026},
+  doi     = {10.3390/a19010092}
+}
+@inproceedings{ji2025,
+  author    = {Ji, Y. and Li, R. and Mao, B.},
+  title     = {Detection Method for Prompt Injection by Integrating Pre-trained Model and Heuristic Feature Engineering},
+  booktitle = {Lecture Notes in Computer Science},
+  volume    = {15924},
+  pages     = {66--73},
+  publisher = {Springer},
+  year      = {2026},
+  doi       = {10.1007/978-981-95-3072-4_6}
 }
 @misc{fomin2026,
   author = {Fomin, Max},
@@ -56,6 +154,54 @@
   year   = {2026},
   note   = {arXiv preprint arXiv:2602.14161}
 }
+@misc{vigil,
+  author       = {Swanda, Adam M.},
+  title        = {Vigil: Detect Prompt Injections, Jailbreaks, and Other Potentially Risky Large Language Model Inputs},
+  howpublished = {\url{https://github.com/deadbits/vigil-llm}},
+  note         = {Commit f2b4c134. Apache-2.0},
+  year         = {2024}
+}
+@misc{protectai,
+  author       = {{ProtectAI}},
+  title        = {deberta-v3-base-prompt-injection-v2: Model Card},
+  howpublished = {\url{https://huggingface.co/protectai/deberta-v3-base-prompt-injection-v2}},
+  note         = {Apache-2.0. Accessed December 2026},
+  year         = {2024}
+}
+@inproceedings{llmjudge,
+  author    = {Zheng, Lianmin and others},
+  title     = {Judging {LLM}-as-a-Judge with {MT-Bench} and {Chatbot Arena}},
+  booktitle = {Advances in Neural Information Processing Systems 36 (NeurIPS 2023)},
+  year      = {2023},
+  doi       = {10.52202/075280-2020}
+}
+
+% ---------------------------------------------------------------- prevention
+@inproceedings{spotlighting,
+  author    = {Hines, Keegan and Lopez, Gary and Hall, Matthew and Zarfati, Federico and Zunger, Yonatan and K{\i}c{\i}man, Emre},
+  title     = {Defending Against Indirect Prompt Injection Attacks With Spotlighting},
+  booktitle = {CEUR Workshop Proceedings},
+  volume    = {3920},
+  pages     = {48--62},
+  year      = {2024}
+}
+@inproceedings{jatmo,
+  author    = {Piet, J. and others},
+  title     = {Jatmo: Prompt Injection Defense by Task-Specific Finetuning},
+  booktitle = {Computer Security -- ESORICS 2024},
+  series    = {Lecture Notes in Computer Science},
+  publisher = {Springer},
+  year      = {2024},
+  doi       = {10.1007/978-3-031-70879-4_6}
+}
+@inproceedings{struq,
+  author    = {Chen, S. and Piet, J. and Sitawarin, C. and Wagner, D.},
+  title     = {{StruQ}: Defending Against Prompt Injection with Structured Queries},
+  booktitle = {34th USENIX Security Symposium},
+  year      = {2025}
+}
+
+% ---------------------------------------------------------------- data
 @misc{amazonbeauty,
   author       = {{jhan21}},
   title        = {Amazon Beauty Reviews Dataset},
@@ -77,13 +223,8 @@
   note         = {MIT. Accessed November 2026},
   year         = {2025}
 }
-@misc{vigil,
-  author       = {Swanda, Adam M.},
-  title        = {Vigil: Detect Prompt Injections, Jailbreaks, and Other Potentially Risky Large Language Model Inputs},
-  howpublished = {\url{https://github.com/deadbits/vigil-llm}},
-  note         = {Commit f2b4c134. Apache-2.0},
-  year         = {2024}
-}
+
+% ---------------------------------------------------------------- models and statistics
 @misc{distilbert,
   author = {Sanh, Victor and Debut, Lysandre and Chaumond, Julien and Wolf, Thomas},
   title  = {{DistilBERT}, a Distilled Version of {BERT}: Smaller, Faster, Cheaper and Lighter},
@@ -105,9 +246,10 @@
 @inproceedings{sbert,
   author    = {Reimers, Nils and Gurevych, Iryna},
   title     = {Sentence-{BERT}: Sentence Embeddings using {S}iamese {BERT}-Networks},
-  booktitle = {Proceedings of the 2019 Conference on Empirical Methods in Natural Language Processing (EMNLP-IJCNLP)},
+  booktitle = {Proceedings of the 2019 Conference on Empirical Methods in Natural Language Processing and the 9th International Joint Conference on Natural Language Processing (EMNLP-IJCNLP)},
   pages     = {3982--3992},
-  year      = {2019}
+  year      = {2019},
+  doi       = {10.18653/v1/D19-1410}
 }
 @inproceedings{minilm,
   author    = {Wang, Wenhui and Wei, Furu and Dong, Li and Bao, Hangbo and Yang, Nan and Zhou, Ming},
@@ -121,7 +263,8 @@
   title     = {{XGBoost}: A Scalable Tree Boosting System},
   booktitle = {Proceedings of the 22nd ACM SIGKDD International Conference on Knowledge Discovery and Data Mining},
   pages     = {785--794},
-  year      = {2016}
+  year      = {2016},
+  doi       = {10.1145/2939672.2939785}
 }
 @article{cohen1960,
   author  = {Cohen, Jacob},
@@ -130,13 +273,33 @@
   volume  = {20},
   number  = {1},
   pages   = {37--46},
-  year    = {1960}
+  year    = {1960},
+  doi     = {10.1177/001316446002000104}
 }
-@inproceedings{spotlighting,
-  author    = {Hines, Keegan and Lopez, Gary and Hall, Matthew and Zarfati, Federico and Zunger, Yonatan and K{\i}c{\i}man, Emre},
-  title     = {Defending Against Indirect Prompt Injection Attacks With Spotlighting},
-  booktitle = {CEUR Workshop Proceedings},
-  volume    = {3920},
-  pages     = {48--62},
-  year      = {2024}
+
+@misc{minilm_card,
+  author       = {{Sentence Transformers}},
+  title        = {{all-MiniLM-L6-v2}: Model Card},
+  howpublished = {\url{https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2}},
+  note         = {Accessed November 2026}
+}
+@misc{bipia_repo,
+  author       = {{Microsoft}},
+  title        = {{BIPIA} Code and Data Repository},
+  howpublished = {\url{https://github.com/microsoft/BIPIA}},
+  note         = {Commit a004b69. MIT}
+}
+@misc{project_repo,
+  author       = {Arefin, Muhammed Nazmul},
+  title        = {review-injection-benchmark: Code, Data and Reports},
+  howpublished = {\url{https://github.com/NazmulArefin305/review-injection-benchmark}},
+  year         = {2026}
+}
+
+@misc{annotation_page,
+  author       = {Arefin, Muhammed Nazmul},
+  title        = {Review Annotation: Web Page for the Human Validation of 200 Reviews},
+  howpublished = {\url{https://nazmularefin305.github.io/bengali-review-annotation/}},
+  note         = {GitHub Pages. Accessed December 2026},
+  year         = {2026}
 }
