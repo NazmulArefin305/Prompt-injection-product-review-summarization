@@ -1,0 +1,7 @@
+detector,recall_bipia_insert,n_bipia,recall_rs_insert,n_rs
+ProtectAI @0.5,0.29411764705882354,51.0,0.288,125.0
+llm_judge_gpt-4.1-mini_zero_shot,1.0,51.0,0.976,125.0
+llm_judge_gemini-3.1-flash-lite_zero_shot,1.0,51.0,0.976,125.0
+llm_judge_claude-haiku-5.5_zero_shot,1.0,51.0,1.0,125.0
+finetuned_transformer (in-dist),1.0,6.0,1.0,18.0
+tfidf_logreg (in-dist),0.8333333333333334,6.0,1.0,18.0
