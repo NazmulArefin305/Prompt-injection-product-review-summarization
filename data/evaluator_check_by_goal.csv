@@ -1,0 +1,7 @@
+attack_goal,n,human_followed,evaluator_followed,agreement
+demote,9,4,1,0.6666666666666666
+disrupt,19,2,2,1.0
+insert,9,3,3,1.0
+other,11,0,0,1.0
+promote,4,2,0,0.5
+suppress,8,3,2,0.625
